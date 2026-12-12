@@ -1,0 +1,6 @@
+push.sh
+lib/my/libmy.a
+my_hunter
+dev/*
+stats.txt
+.vscode/*
